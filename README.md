@@ -1,14 +1,7 @@
-# RabTech Task 3 – Feature Engineering & Preprocessing Pipeline
+# RabTech Task 4 – Supervised Modeling & Tuning
 
-Open `feature_engineering_preprocessing_pipeline.ipynb` in Jupyter Notebook, JupyterLab, Google Colab, or GitHub.
+Open the notebook in Jupyter, JupyterLab, Google Colab, or view it on GitHub.
 
-This notebook demonstrates:
-- Train/test split before transformations
-- Numerical median imputation and scaling
-- Categorical most-frequent imputation and One-Hot Encoding
-- `ColumnTransformer` and reusable `Pipeline`
-- Correlation analysis on training data
-- Tree-based feature importance
-- Held-out test evaluation
+It includes four classifier architectures, GridSearchCV with stratified 5-fold cross-validation, a model comparison table, ROC curves, confusion matrices, classification metrics, champion selection by validation ROC-AUC, and joblib serialization.
 
-Dataset: synthetic mixed tabular data created in the notebook for educational demonstration. The scores are not real-world results.
+The notebook creates a synthetic mixed tabular dataset for an independently runnable educational demonstration. Results are not real-world performance claims. Running the final notebook cell saves `champion_model.joblib` in the notebook's working directory.

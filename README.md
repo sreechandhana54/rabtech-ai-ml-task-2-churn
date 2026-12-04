@@ -1,7 +1,21 @@
-# RabTech Task 4 – Supervised Modeling & Tuning
+# Task 5: Deep Learning / NLP Text Classifier
 
-Open the notebook in Jupyter, JupyterLab, Google Colab, or view it on GitHub.
+## Project
+SMS Spam Detection using TF-IDF and a PyTorch Multi-Layer Neural Network.
 
-It includes four classifier architectures, GridSearchCV with stratified 5-fold cross-validation, a model comparison table, ROC curves, confusion matrices, classification metrics, champion selection by validation ROC-AUC, and joblib serialization.
+## Notebook contents
+- Synthetic example text data (spam / ham), with clear limitations
+- Train/validation/test split
+- TF-IDF vectorization fitted only on training data
+- PyTorch MLP with Batch Normalization and Dropout
+- Validation monitoring and early stopping
+- Loss and accuracy training curves
+- Test-set metrics and confusion matrix
+- Sample predictions with class confidence
+- Optional model and vectorizer serialization
 
-The notebook creates a synthetic mixed tabular dataset for an independently runnable educational demonstration. Results are not real-world performance claims. Running the final notebook cell saves `champion_model.joblib` in the notebook's working directory.
+## Run
+Open `deep_learning_nlp_text_classifier_pytorch.ipynb` in Google Colab or Jupyter Notebook and run cells from top to bottom. Install the listed dependencies if they are not already available.
+
+## Important limitation
+The included data is synthetic and designed for reproducible demonstration. It is not suitable for claiming real-world model performance. Replace it with a properly licensed, representative dataset before real deployment.
